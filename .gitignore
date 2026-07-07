@@ -1,0 +1,13 @@
+.DS_Store
+*.o
+*.exe
+*.log
+tags
+build/
+a.out
+server
+client
+.vscode/
+.idea/
+.nvim/
+.record/
